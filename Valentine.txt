@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Be My Valentine ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        #yesBtn, #noBtn {
+            padding: 15px 25px;
+            font-size: 18px;
+            margin: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+        }
+
+        #yesBtn {
+            background-color: #ff4d88;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: grey;
+            color: white;
+        }
+
+        #message {
+            display: none;
+            margin-top: 40px;
+            font-size: 18px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Rotye ❤️<br>Will you be my Valentine?</h1>
+
+<button id="yesBtn">Yes ❤️</button>
+<button id="noBtn">No</button>
+
+<div id="message">
+    <p>
+    <strong>To Rotye ❤️</strong><br><br>
+    Today, I am not sending this message to argue or complain, my love.  
+    I just want to appreciate you for being my girl.<br><br>
+    You are one of the strongest and most beautiful women I have ever met.  
+    You bring peace into my life, and I feel safe and happy when I am with you.<br><br>
+    I truly love you, and I will always stand by your side.<br><br>
+    I would love to spend time with you — maybe take a walk on the beach or go for a simple ice cream date.<br><br>
+    Tap here to listen to your playlist 🎵❤️
+    </p>
+</div>
+
+<script>
+    let yesBtn = document.getElementById("yesBtn");
+    let noBtn = document.getElementById("noBtn");
+    let message = document.getElementById("message");
+
+    let size = 18;
+
+    noBtn.addEventListener("click", function() {
+        size += 10;
+        yesBtn.style.fontSize = size + "px";
+    });
+
+    yesBtn.addEventListener("click", function() {
+        message.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
